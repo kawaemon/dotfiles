@@ -101,8 +101,8 @@ syntax['DiffChange'] = {fg=colors.yellow,bg=colors.base02,guisp=colors.yellow}
 syntax['DiffDelete'] = {fg=colors.red,bg=colors.base02,style='bold'}
 syntax['DiffText'] = {fg=colors.blue,bg=colors.base02,guisp=colors.blue}
 
-syntax['StatusLine'] = {fg=colors.base02,bg=colors.base2,style='reverse'}
-syntax['StatusLineNC'] = {fg=colors.base02,bg=colors.base1,style='reverse'}
+syntax['StatusLine'] = {fg=colors.base0,bg=colors.base02}
+syntax['StatusLineNC'] = {fg=colors.base0,bg=colors.base02}
 syntax['TabLineSel'] = {fg=colors.base2,bg=colors.base02}
 syntax['NormalMode'] = {fg=colors.base02,bg=colors.base2,style='reverse'}
 
