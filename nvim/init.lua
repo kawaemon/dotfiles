@@ -11,6 +11,7 @@ if not lightweight then
     require("kplugin")
 end
 
+require("ksystem")
 require("knetrw")
 require("kfzf")
 require("kgit")
