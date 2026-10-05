@@ -299,6 +299,11 @@ syntax['pandocMetadata'] = {fg=colors.blue}
 syntax['pandocMetadataKey'] = {fg=colors.blue}
 syntax['pandocMetadata'] = {fg=colors.blue,style='bold'}
 
+-- nvim's builtin markdown syntax flags a bare `_` between word characters
+-- (e.g. snake_case) as markdownError, linked to Error (red bg) by default --
+-- too noisy for ordinary prose/identifiers, so treat it as plain text.
+syntax['markdownError'] = syntax['Normal']
+
 -- link
 syntax['Boolean'] = syntax['Constant']
 syntax['Character'] = syntax['Constant']
