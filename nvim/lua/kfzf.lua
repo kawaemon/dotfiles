@@ -30,8 +30,7 @@ local function open_picker()
         col = math.floor((vim.o.columns - width) / 2),
     })
 
-    vim.fn.jobstart(cmd, {
-        term = true,
+    vim.fn.termopen(cmd, {
         on_exit = function()
             if vim.api.nvim_win_is_valid(win) then
                 vim.api.nvim_win_close(win, true)
