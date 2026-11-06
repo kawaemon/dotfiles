@@ -1,4 +1,4 @@
-model = "gpt-5.6-sol"
+model = "gpt-6.1-sol"
 model_reasoning_effort = "medium"
 approvals_reviewer = "guardian_subagent"
 plan_mode_reasoning_effort = "xhigh"
