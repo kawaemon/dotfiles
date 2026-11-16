@@ -63,7 +63,7 @@ vim.opt.ignorecase = true
 vim.opt.matchpairs:append({ "<:>" })
 vim.opt.diffopt:append({ "algorithm:histogram" })
 
--- idk why default theme is a mess
+vim.g.solarized_termtrans = 1
 require("ksolarized")
 
 vim.opt.matchtime = 2
