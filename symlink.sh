@@ -20,9 +20,6 @@ ln -sfvn $PWD/nvim $HOME/.config/nvim
 ln -sfv $PWD/starship.toml $HOME/.config/starship.toml
 ln -sfvn $PWD/polybar $HOME/.config/polybar
 
-mkdir -p $HOME/.config/alacritty/
-ln -sfv $PWD/alacritty.toml $HOME/.config/alacritty/alacritty.toml
-
 mkdir -p $HOME/.config/ghostty/
 ln -sfv $PWD/ghostty $HOME/.config/ghostty/config.ghostty
 
