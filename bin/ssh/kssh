@@ -15,6 +15,7 @@ LEGACY = """ \
 -o KexAlgorithms=+diffie-hellman-group14-sha1,diffie-hellman-group1-sha1 \
 -o Ciphers=+aes256-cbc,aes128-cbc \
 -o HostKeyAlgorithms=+ssh-rsa \
+-o PreferredAuthentications=password -o PubkeyAuthentication=no \
 -o SetEnv=TERM=xterm \
 """
 
