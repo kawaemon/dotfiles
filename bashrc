@@ -1,6 +1,7 @@
 alias ls='ls -h --color'
 alias grep='grep --color'
 alias sl=ls
+alias s=ssh
 
 alias lg='lazygit'
 alias repo='__D=`ghq list | fzf` && cd "$HOME/repo/$__D"'
